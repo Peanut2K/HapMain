@@ -1,0 +1,148 @@
+.gallery{
+    height: 150;
+    width: 100% ;
+}
+
+.vid-co{
+    display: flex;
+    align-items: center;
+    flex-direction: column ;
+
+    label{
+        margin-bottom: 10px;
+        margin-top: 60px;
+    }
+}
+
+.vid{
+    width: 180px;
+    height: 320px;
+}
+
+.container{
+    position: relative;
+    width: auto;
+    height: 500px;
+}
+/* @-webkit-keyframes fadeIn{
+    from{
+        opacity: 0;
+        -webkit-transform: translateY(-15%);
+    }
+    to{
+        opacity: 1;
+        -webkit-transform: translateY(0px);
+    }
+}
+
+@keyframes fadeIn{
+    from{
+        opacity: 0;
+        transform: translateY(-15%);
+    }
+    to{
+        opacity: 1;
+        transform: translateY(0px);
+    }
+} */
+.image-wrapper{
+    max-height: 100%;
+    
+}
+
+.transition-image {
+    transition: opacity 0.5s ease-in-out;
+}
+
+img{
+    position: relative;
+    width: auto;
+    height: auto;
+    max-width: 150px;
+    max-height: 150px;
+    overflow: hidden;
+}
+#img-center{
+    position: relative;
+    width: 100%;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+.hidden {
+    opacity: 0;
+    transform: translateY(-15%);
+    transition: opacity 2s,transform 2s;
+}
+
+.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+.container .content{
+    position: absolute;
+}
+.text-container {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    color: black;
+}
+#img-top-left{
+    top: 30px;
+    left: 10px;
+}
+#img-top-right{
+    top: 0;
+    right: 0;
+}
+#img-bottom-left{
+    bottom: 25px;
+    left: 0;
+}
+#img-bottom-right{
+    bottom: 0;
+    right: 0;
+}
+
+/* Parallax */
+.img-container {
+    height: 100vh;
+    scroll-snap-align: start;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.img-container > div {
+    width: 300px;
+    height: 400px;
+    margin: 20px;
+    background: #f5f5f5;
+    overflow: hidden;
+}
+
+.img-container img {
+    width: 300px;
+    height: 400px;
+}
+
+.img-container h2 {
+    color: #0cdcf7;
+    margin: 0;
+    font-family: JetBrains Mono, monospace;
+    font-size: 50px;
+    font-weight: 700;
+    letter-spacing: -3px;
+    line-height: 1.2;
+    position: absolute;
+    display: inline-block;
+    top: calc(50% - 25px);
+    left: calc(50% + 120px);
+}
+
+.Slide{
+    padding: 20px;
+    width:95%;
+}
