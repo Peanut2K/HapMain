@@ -113,4 +113,23 @@ p {
   .letter-container {
     width: 800px;
   }
+  .Happy {
+    margin-left: 65px;
+  }
+  .paper {
+    margin-left: 28px;
+  }
+  .text{
+    margin-left: 40px;
+  }
+  .Head{
+    margin-left: 20px;
+    margin-top: 20px;
+  }
+  .Bless{
+    margin-left: 40px;
+  }
+  .Foot{
+    margin-left: 20px;
+  }
 }

@@ -41,16 +41,16 @@ return (
     <div className="gallery" >
         <div className="container">
             <div className="image-wrapper content hidden" id="img-top-left">
-                <img src="/pun7.jpg" alt=""  />
+                <img src="/pw7.png" alt=""  style={{ transform: "scale(1.2)", transformOrigin: "center" }}/>
             </div>
             <div className="image-wrapper content hidden" id="img-top-right">
-                <img src="/pun6.jpg" alt=""  />
+                <img src="/pw5.jpg" alt=""  />
             </div>
             <div className="image-wrapper content hidden" id="img-bottom-left">
-                <img src="/pun1.jpg" alt=""  />
+                <img src="/pw6.jpg" alt=""  />
             </div>
             <div className="image-wrapper content hidden" id="img-bottom-right">
-                <img src="/pun2.jpg" alt="" />
+                <img src="/pw4.jpg" alt="" />
             </div>
             <div className="text-container hidden" id="center" style={{fontWeight:""}}>
                 <p>Wishing you a day filled with love, laughter, and the joy of knowing how much you’re loved. Happy Birthday!</p> 
@@ -58,18 +58,18 @@ return (
         </div>
         
         <div className="vid-co">
-            <label>ตลกคาเฟ่ คณะหนึ่ง 252525252</label>
-            <video id="myVideo" className="vid" playsInline preload="metadata" autoPlay muted loop>
-            <source src="/punc2.mp4" type="video/mp4" />
+            <label>หลับทุกวี่ทุกวัน ถถถถ</label>
+            <li id="pic" className="ct" style={{ }}></li>
+            {/* <video id="myVideo" className="vid" playsInline preload="metadata" autoPlay muted loop>
+            <source src="/andac.mov" type="video/mp4" />
             Your browser does not support the video tag.
-            </video>
-
-
+            </video> */}
         </div>
+        
         
         <div className="Slide">
         <Slide />
-        <h3> ขอให้มีความสุขตลอดทั้งปีเรยยยย เย่ :) </h3>
+        <h3>ดาวบอกหน้าเหมือนหนอนมาก 525525225</h3>
         </div>
 
     </div>

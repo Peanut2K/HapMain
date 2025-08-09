@@ -33,13 +33,13 @@ const Letter = () => {
         transition: 'height 1s ease',
       }}
     >
-      <div><h2>Happy Birthday 🍰</h2></div>
+      <div><h2 className="Happy">Happy Birthday 🍰</h2></div>
       <div className="paper">
         <div className="section top-section">
           <div className="content">
-            <p className="Head">To Jao PunPun</p>
-            <p className="text">แฮปปรี้ๆ PunPun's Day 19 แร้ว ขอให้ปีนี้เป็นปีที่ดีมากๆเด้อไว้ไปเที่ยวด้วยกันที่นัดไม่ล่มนะ 22552252 อยู่จีนเดะก้คงลืมพี่ๆละเส้า กลับมาจีนครั้งหน้าเดะเลี้ยงข้าวมา =^=</p>
-            <p className="Foot">Oat</p>
+            <p className="Head">To I'Praewa 💌</p>
+            <p className="text">Yooo ว่าไง ให้จดหมายนี้เป็นตัวแทนคำอวยพรวันเกิดละกัร :) ก้ขอให้เป็นปีที่ดีและมีความสุขมากๆเด้อ มีอะไรก้ทักมาได้เสมอตลอด 24/7 252525 ไว้เจอกัน =^=</p>
+            <p className="Foot">P'Oat</p>
           </div>
         </div>
 
@@ -51,8 +51,8 @@ const Letter = () => {
           }}
         >
           <div className="content">
-            <p className="text">HBD ปันปัน 🎉 รอบที่สามเอาให้แม่ดูด้วย แฮปสาวจีนขอให้เติบโตเป็นลูกที่ดีของคุณแม่ Python A, Cal A ใช่ชีวิตที่จีนแบบแฮปปี้กินบุฟเฟ่เบิ้มๆ จุใจๆ กลับจีนรอบหน้ารอเจอค่ายยุธ☠️</p>
-            <p className="Foot">Chat</p>
+            <p className="text">แฮปปี้พราววาเดย์ ขอให้ปีนี้เป็นปีที่ดี ปี 1 ครั้งนี้ เป็นในแบบที่หวังตั้งใจ เจอเพื่อนใหม่ดี ๆ และมีความสุขตลอดทั้งปีเลย ที่สำคัญขอให้สุขภาพแข็งแรงด้วย จะทำอะไรก็ขอให้สมหวังตั้งใจ ไว้ไปเที่ยวด้วยกันอีก อิอิ มิสยู้วววววว</p>
+            <p className="Foot">P'Daw</p>
           </div>
         </div>
 

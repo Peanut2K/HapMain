@@ -16,3 +16,16 @@
     transition: opacity 1s;
     opacity: 1;
 }
+
+@media (min-width: 1024px) {
+    .initial_text{
+        /* margin: auto;
+        margin-top: 30px;
+        font-size: 22px; */
+        margin: auto;
+        margin-top: 30px;
+        font-size: 22px;
+        width: 650px; 
+        line-height: 2;
+    }
+}

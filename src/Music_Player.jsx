@@ -39,7 +39,7 @@ const MusicPlayer = () => {
             borderRadius: '50%',
             boxShadow: '0 4px 8px rgba(0, 0, 0, 0.1)',
             position: 'absolute',
-            top: 0,
+            top: 0.5,
             left: 70
           }}
         />

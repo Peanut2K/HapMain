@@ -42,3 +42,12 @@ body{
         width: 100px;
     }
 }
+
+@media (min-width: 1024px) {
+    .rose img{
+        width: 150px;
+        margin-top: -80px;
+    }
+    ;
+}
+

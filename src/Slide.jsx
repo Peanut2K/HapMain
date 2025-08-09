@@ -1,14 +1,48 @@
-import { useRef, useEffect } from "react"
+import { useRef, useEffect, useState } from "react";
+
 import './Slide.css';
+import { image } from "motion/react-client";
 
 export default function Slide() {
     const ref = useRef(null)
+    const [isDragging, setIsDragging] = useState(false);
+    const [startX, setStartX] = useState(0);
+    const [scrollLeft, setScrollLeft] = useState(0);
+
+    
 
     useEffect(() => {
-        if (ref.current) {
-            ref.current.scrollTo({ left: 0, behavior: "smooth" })
-        }
-    }, [])
+        const slider = ref.current;
+    
+        const handleMouseDown = (e) => {
+          setIsDragging(true);
+          setStartX(e.pageX - slider.offsetLeft);
+          setScrollLeft(slider.scrollLeft);
+        };
+    
+        const handleMouseLeave = () => setIsDragging(false);
+        const handleMouseUp = () => setIsDragging(false);
+    
+        const handleMouseMove = (e) => {
+          if (!isDragging) return;
+          e.preventDefault();
+          const x = e.pageX - slider.offsetLeft;
+          const walk = (x - startX) * 1.5;
+          slider.scrollLeft = scrollLeft - walk;
+        };
+    
+        slider.addEventListener("mousedown", handleMouseDown);
+        slider.addEventListener("mouseleave", handleMouseLeave);
+        slider.addEventListener("mouseup", handleMouseUp);
+        slider.addEventListener("mousemove", handleMouseMove);
+    
+        return () => {
+          slider.removeEventListener("mousedown", handleMouseDown);
+          slider.removeEventListener("mouseleave", handleMouseLeave);
+          slider.removeEventListener("mouseup", handleMouseUp);
+          slider.removeEventListener("mousemove", handleMouseMove);
+        };
+      }, [isDragging, startX, scrollLeft]);
 
     return (
         <div id="example">
@@ -16,14 +50,10 @@ export default function Slide() {
             <ul ref={ref}>
                 <li id="pic1" className="ct" style={{ }}> </li>
                 <li id="pic2" className="ct" style={{ }}></li>
-                <li id="pic3" className="video-bg" style={{ }}>
-                    <video id="myVideo" className="vid" playsInline preload="metadata" autoPlay muted loop>
-                    <source src="/punc1.mp4" type="video/mp4" />
-                    Your browser does not support the video tag.
-                    </video>
-                </li>
+                <li id="pic3" className="ct" style={{ }}></li>
                 <li id="pic4" className="ct" style={{ }}></li>
                 <li id="pic5" className="ct" style={{ }}></li>
+                <li id="pic7" className="ct" style={{ }}></li>
                 <li id="pic6" className="ct" style={{ }}></li>
             </ul>
         </div>
