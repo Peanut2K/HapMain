@@ -1,7 +1,6 @@
 import { useRef, useEffect, useState } from "react";
 
 import './Slide.css';
-import { image } from "motion/react-client";
 
 export default function Slide() {
     const ref = useRef(null)
@@ -53,7 +52,12 @@ export default function Slide() {
                 <li id="pic3" className="ct" style={{ }}></li>
                 <li id="pic4" className="ct" style={{ }}></li>
                 <li id="pic5" className="ct" style={{ }}></li>
-                <li id="pic7" className="ct" style={{ }}></li>
+                <li id="pic7" className="video-bg" style={{ }}>
+                    <video id="myVideo" className="vid" playsInline preload="metadata" autoPlay muted loop>
+                    <source src="/bamc2.MOV" type="video/mp4" />
+                    Your browser does not support the video tag.
+                    </video>
+                </li>
                 <li id="pic6" className="ct" style={{ }}></li>
             </ul>
         </div>

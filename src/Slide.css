@@ -30,42 +30,39 @@
 }
 
 #pic1{
-    background-image: url(/pw1.jpg);
+    background-image: url(/bam5.jpg);
     background-size: 100%;
     background-position-y: 50%;
 }
 
 #pic2{
-    background-image: url(/pw2.jpg);
-    background-size: 100%;
-    background-position-y: -80px;
+    background-image: url(/bam2.jpg);
+    background-size: 200%;
+    background-position-y: -150px;
+    background-position-x: -300px;
 }
 
 #pic3{
-    background-image: url(/pw3.jpg);
+    background-image: url(/bam4.jpg);
     background-size: 150%;
     background-position-y: -140px;
     background-position-x: -30px;
 }
 
 #pic4{
-    background-image: url(/pw8.jpg);
+    background-image: url(/bam6.jpg);
     background-size: 100%;
     background-position-y: -80px;
 }
 
 #pic5{
-    background-image: url(/pw9.jpg);
-    background-size: 120%;
-    background-position-x: -40px;
-    background-position-y: -150px;
+    background-image: url(/bam7.jpg);
+    background-size: 100%;
 }
 
 #pic7{
-    background-image: url(/pw10.jpg);
-    background-size: 125%;
-    background-position-x: -50px;
-    background-position-y: -170px;
+    background-image: url(/bamc2.MOV);
+    background-size: 167%;
 }
 
 #pic6{

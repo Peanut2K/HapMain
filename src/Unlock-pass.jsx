@@ -6,7 +6,7 @@ const Pass = () => {
   const [password, setPassword] = useState(['', '', '', '']);
   const [isUnlocked, setIsUnlocked] = useState(false);
   const inputRefs = useRef([]);
-  const correctPassword = '2411';
+  const correctPassword = '2420';
 
   useEffect(() => {
     if (!isUnlocked) {
@@ -33,7 +33,7 @@ const Pass = () => {
   };
 
   const hint = ()=>{
-    alert("รหัสผ่านคือ 2 ตัวแรกวันเกิดโอ๊ต 2 ตัวหลังวันเกิดดาว อิอิ")
+    alert("รหัสผ่านคือ 2 ตัวแรกวันเกิดโอ๊ต 2 ตัวหลังวันเกิดฉัตร อิอิ")
   }
   const handleSubmit = (e) => {
     e.preventDefault();
