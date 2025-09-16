@@ -9,7 +9,7 @@ function StartText() {
           onInit={(typewriter) => {
             typewriter
               .typeString("Ay Yo! First of all, <br>")
-              .typeString("Happy 19th Birthday to you!! <br>")
+              .typeString("Happy 20th Birthday to you!! <br>")
               .callFunction(() => {
                 console.log("String typed out!");
               })

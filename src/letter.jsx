@@ -37,8 +37,8 @@ const Letter = () => {
       <div className="paper">
         <div className="section top-section">
           <div className="content">
-            <p className="Head">To N&apos;Bam 💌</p>
-            <p className="text">Yo เจ้าแบม พี่ก้มีของขวัญเล็กๆน้อยๆให้เหมือนกัน 252525 ก้ขออวยพรให้มีความสุขทั้งปี ยิ้มเยอะๆ และก้มีแฟนคนโปรดไวๆ 2522552 มีเรื่องอะไรก้ทักมาคุยได้โลดดดด</p>
+            <p className="Head">To N&apos;Cartoon 💌</p>
+            <p className="text">Yo มาอวยพรให้ละ 525252 พอดีติดสอบนิดโหน่ย ก้วันเกิดปีนี้ขอให้มีความสุขมากๆเด้ออ แข็งแรงๆ เฮงๆรวยๆ มีอะไรก้มาคุยกะพี่ๆดั้ย 20 แล้วนี้น่าจะดูแลตัวเองได้แล้วเนาะ :)</p>
             <p className="Foot">P&apos;Oat</p>
           </div>
         </div>
@@ -51,7 +51,7 @@ const Letter = () => {
           }}
         >
           <div className="content">
-            <p className="text">แฮปน้องแบมขอให้เป็นลูกที่ดีของแม่พ่อ หลานที่ดีของปู่ ย่า ใครเห็นใครรัก ใครเห็น ใครชอบ มีแฟนในเร็ววัน พบความรักที่ดี</p>
+            <p className="text">やあ！元気？今年もたくさんの素晴らしい経験がありますように。仕事でも祝福がありますように。君の努力と決意は、いつか必ず報われると信じてるよ。</p>
             <p className="Foot">P&apos;Chat</p>
           </div>
         </div>
