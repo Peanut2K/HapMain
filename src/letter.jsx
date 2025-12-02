@@ -37,9 +37,9 @@ const Letter = () => {
       <div className="paper">
         <div className="section top-section">
           <div className="content">
-            <p className="Head">To N&apos;Cartoon 💌</p>
-            <p className="text">Yo มาอวยพรให้ละ 525252 พอดีติดสอบนิดโหน่ย ก้วันเกิดปีนี้ขอให้มีความสุขมากๆเด้ออ แข็งแรงๆ เฮงๆรวยๆ มีอะไรก้มาคุยกะพี่ๆดั้ย 20 แล้วนี้น่าจะดูแลตัวเองได้แล้วเนาะ :)</p>
-            <p className="Foot">P&apos;Oat</p>
+            <p className="Head">To I&apos;LoveSong 💌</p>
+            <p className="text">Yooo Bro รส ว่าเราก็ไม่ค่อยได้คุยกันเท่าไหร่เลยเนอะ 52525 แต่มึงก้ friendly มากมีคุยกันบ้าง ถึงจะไม่สนิทแต่ก้สบายใจที่จะคุยด้วยนะ =^= ก้ Happy Birthday เว้ยย ขอให้มีความสุขมากๆ ร่ำรวยทั้งเงินทองและความรัก ขอให้เป็นปีที่ดีทั้งปีนี้และปีหน้าเรย เย่ะ</p>
+            <p className="Foot">Oat</p>
           </div>
         </div>
 
@@ -51,8 +51,8 @@ const Letter = () => {
           }}
         >
           <div className="content">
-            <p className="text">やあ！元気？今年もたくさんの素晴らしい経験がありますように。仕事でも祝福がありますように。君の努力と決意は、いつか必ず報われると信じてるよ。</p>
-            <p className="Foot">P&apos;Chat</p>
+            <p className="text">Hbd professional book sales gurl ขอให้มีความสุข ความเจริญ ทำสิ่งใด….สมความปราถนา….ทุกประการ….เทิญ…..มิสยู….เมื่อไหร….นัดกินข้าว….</p>
+            <p className="Foot">Chat</p>
           </div>
         </div>
 
@@ -64,7 +64,7 @@ const Letter = () => {
           }}
         >
           <div className="content">
-            <p className="Bless">Last but not least, I want to thank you, my dearest Nong, for always being by my side. May life bring you endless joy, love, and success in everything you do. You truly deserve the best this world has to offer!</p>
+            <p className="Bless">Last but not least, I want to thank you, my dearest friend, for always being by my side. May life bring you endless joy, love, and success in everything you do. You truly deserve the best this world has to offer!</p>
           </div>
         </div>
       </div>

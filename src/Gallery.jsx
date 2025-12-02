@@ -41,16 +41,16 @@ return (
     <div className="gallery" >
         <div className="container">
             <div className="image-wrapper content hidden" id="img-top-left">
-                <img src="/CT4.jpg" alt=""  style={{ transform: "scale(1.2)", transformOrigin: "center" }}/>
+                <img src="/ls9.jpg" alt=""  style={{ transform: "scale(1.2)", transformOrigin: "center" }}/>
             </div>
             <div className="image-wrapper content hidden" id="img-top-right">
-                <img src="/CT2.jpg" alt=""  />
+                <img src="/ls6.jpg" alt=""  />
             </div>
             <div className="image-wrapper content hidden" id="img-bottom-left">
-                <img src="/CT8.jpg" alt=""  />
+                <img src="/ls5.jpg" alt=""  />
             </div>
             <div className="image-wrapper content hidden" id="img-bottom-right">
-                <img src="/CT3.jpg" alt="" />
+                <img src="/ls10.jpg" alt="" />
             </div>
             <div className="text-container hidden" id="center" style={{fontWeight:""}}>
                 <p>Wishing you a day filled with love, laughter, and the joy of knowing how much you’re loved. Happy Birthday!</p> 
@@ -58,10 +58,10 @@ return (
         </div>
         
         <div className="vid-co">
-            <label>ไม่ตั้งใจประชุมไง ฟ้องพี่ต้นละ</label>
+            <label>ดิจิตอลฟุตลองชีส</label>
             {/* <li id="pic" className="ct" style={{ }}></li> */}
             <video id="myVideo" className="vid" playsInline preload="metadata" autoPlay muted loop>
-            <source src="/CTC.mp4" type="video/mp4" />
+            <source src="/lsV.mp4" type="video/mp4" />
             Your browser does not support the video tag.
             </video>
         </div>
@@ -69,7 +69,7 @@ return (
         
         <div className="Slide">
         <Slide />
-        <h3>โตแล้วเด้อ ดูแลตัวเองได้แล้วเย่</h3>
+        <h3>คถ ยุธ เลยปะ 52525252525252</h3>
         </div>
 
     </div>

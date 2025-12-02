@@ -9,13 +9,13 @@ function StartText() {
           onInit={(typewriter) => {
             typewriter
               .typeString("Ay Yo! First of all, <br>")
-              .typeString("Happy 20th Birthday to you!! <br>")
+              .typeString("Happy 21st Birthday to you!! <br>")
               .callFunction(() => {
                 console.log("String typed out!");
               })
               .pauseFor(500)
               .changeDelay(50)
-              .typeString(" I have a little something special for you Eiei <br>")
+              .typeString("Chat and I (Oat) have a little something special for you Eiei <br>")
               .typeString("It's a one-of-a-kind gift that exists nowhere else in the world. ")
               .typeString("Don’t forget to click play on the music above before you scroll down. Enjoy!")
               .callFunction(() => {

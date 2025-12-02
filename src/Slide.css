@@ -30,39 +30,44 @@
 }
 
 #pic1{
-    background-image: url(/CT5.jpg);
+    background-image: url(/ls1.jpg);
     background-size: 100%;
     background-position-y: 50%;
 }
 
 #pic2{
-    background-image: url(/CT6.jpg);
-    background-size: 120%;
-    background-position-x: -50px;
-    background-position-y: -100px;
+    background-image: url(/ls2.jpg);
+    background-size: 140%;
+    background-position-x: -120px;
+    background-position-y: -30px;
 }
 
 #pic3{
-    background-image: url(/CT7.jpg);
-    background-size: 100%;
+    background-image: url(/ls3.jpg);
+    background-size: 130%;
+    background-position-y: 0px;
+    background-position-x: -50px;
 }
 
 #pic4{
-    background-image: url(/CT1.jpg);
+    background-image: url(/ls4.jpg);
     background-size: 120%;
-    background-position-y: -180px;
+    background-position-y: -50px;
+    background-position-x: -50px;
 }
 
 #pic5{
-    background-image: url(/CT9.jpg);
-    background-size: 190%;
-    background-position-y: -270px;
+    background-image: url(/ls7.jpg);
+    background-size: 170%;
+    background-position-y: 0px;
+    background-position-x: -40px;
 }
 
 #pic7{
-    background-image: url(/CT10.jpg);
+    background-image: url(/ls8.jpg);
     background-size: 140%;
     background-position-x: -50px;
+    background-position-y: -100px;
 }
 
 #pic6{

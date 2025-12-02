@@ -52,12 +52,13 @@ export default function Slide() {
                 <li id="pic3" className="ct" style={{ }}></li>
                 <li id="pic4" className="ct" style={{ }}></li>
                 <li id="pic5" className="ct" style={{ }}></li>
-                <li id="pic7" className="video-bg" style={{ }}>
+                <li id="pic7" className="ct" style={{ }}></li>
+                {/* <li id="pic7" className="video-bg" style={{ }}>
                     <video id="myVideo" className="vid" playsInline preload="metadata" autoPlay muted loop>
                     <source src="/bamc2.MOV" type="video/mp4" />
                     Your browser does not support the video tag.
                     </video>
-                </li>
+                </li> */}
                 <li id="pic6" className="ct" style={{ }}></li>
             </ul>
         </div>
